@@ -5,13 +5,26 @@ AI researcher and clinician working on deep learning for healthcare.
 
 ---
 
-### Current projects
+### Featured Projects
 
-- 🔬 [HCC Risk Predictor](https://github.com/ashishshiwlani/hcc-risk-predictor) — LightGBM + SHAP, PDF clinical report export
-- 🩻 [BI-RADS Classifier](https://github.com/ashishshiwlani/birads-multimodal-classifier) — EfficientNet-B3 + BioBERT late fusion
-- 🫁 [Pneumonia Detector](https://github.com/ashishshiwlani/chest-xray-pneumonia-detector) — ResNet18 + Grad-CAM + DICOM support
-- 🏥 [Readmission Predictor](https://github.com/ashishshiwlani/hospital-readmission-risk) — XGBoost + BioBERT + calibration curves
-- 💬 [Medical Q&A RAG](https://github.com/ashishshiwlani/medical-qa-rag) — FAISS + Sentence-Transformers + Mistral-7B streaming
+| | Project | Stack |
+|--|---------|-------|
+| 🔬 | [HCC Risk Predictor](https://github.com/ashishshiwlani/hcc-risk-predictor) — Hepatocellular carcinoma risk stratification with PDF clinical report export | LightGBM · SHAP · Streamlit |
+| 🩻 | [BI-RADS Classifier](https://github.com/ashishshiwlani/birads-multimodal-classifier) — Mammography BI-RADS grading from image + radiology report | EfficientNet-B3 · BioBERT · Grad-CAM |
+| 🫁 | [Pneumonia Detector](https://github.com/ashishshiwlani/chest-xray-pneumonia-detector) — Chest X-ray classifier with DICOM support and ROC/PR evaluation | ResNet18 · PyTorch · Grad-CAM |
+| 🏥 | [Readmission Predictor](https://github.com/ashishshiwlani/hospital-readmission-risk) — 30-day hospital readmission risk with calibration curves | XGBoost · BioBERT · SHAP |
+| 💬 | [Medical Q&A RAG](https://github.com/ashishshiwlani/medical-qa-rag) — Retrieval-augmented chatbot with token-by-token streaming | FAISS · Sentence-Transformers · Mistral-7B |
+
+---
+
+### Earlier Work
+
+| | Project | Stack |
+|--|---------|-------|
+| ❤️ | [Cardio Risk Forecast](https://github.com/ashishshiwlani/cardio-risk-forecast) — Cardiovascular disease risk prediction | Jupyter · scikit-learn |
+| 🔬 | [Breast Cancer Prediction](https://github.com/ashishshiwlani/ashishshiwlani-breast-cancer-prediction-from-mammograms) — Mammogram classification | Jupyter · Deep Learning |
+| 🩺 | [Smart Symptom AI](https://github.com/ashishshiwlani/smart-symptom-ai) — Symptom-based disease prediction | Jupyter · ML |
+| 🧬 | [Breast Cancer Diagnosis](https://github.com/ashishshiwlani/breast-cancer-diagnosis) — Diagnostic classifier on clinical features | Jupyter · scikit-learn |
 
 ---
 
@@ -37,3 +50,5 @@ AI researcher and clinician working on deep learning for healthcare.
 ---
 
 [![Email](https://img.shields.io/badge/Email-ashiwlani33@gmail.com-red?style=flat&logo=gmail)](mailto:ashiwlani33@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/ashish-s-9899b537)
+[![Website](https://img.shields.io/badge/Website-ashishshiwlani.com-green?style=flat)](https://ashishshiwlani.com)
