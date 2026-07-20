@@ -1,6 +1,6 @@
 ## Hi, I'm Ashish 👋
 
-AI researcher and clinician working on deep learning for healthcare.  
+Data engineer and healthcare AI researcher working on deep learning for healthcare. 
 39 published papers across cancer AI, cardiovascular ML, and clinical NLP.
 
 ---
@@ -32,7 +32,7 @@ AI researcher and clinician working on deep learning for healthcare.
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-39_papers-4285F4?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=mHQwgcoAAAAJ&hl=en)
 
-39 publications on PubMed — cancer AI, cardiovascular risk, clinical NLP, fetal health, hepatology, and neurological AI.
+39 peer-reviewed publications — cancer AI, cardiovascular risk, clinical NLP, fetal health, hepatology, and neurological AI.
 
 ---
 
